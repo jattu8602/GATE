@@ -185,3 +185,39 @@ To access admin features, ensure your user has the `ADMIN` role in the database.
 
 _This platform is designed to provide a comprehensive CLAT preparation experience with powerful admin controls and a modern user interface._
 # GATE
+
+.env
+```
+
+# MongoDB Connection
+DATABASE_URL=mongodb+srv://username:password@cluster0.mongodb.net/OUTLAWED?retryWrites=true&w=majority
+
+# NextAuth (Authentication)
+NEXTAUTH_URL="http://localhost:3000"
+NEXTAUTH_SECRET="your_nextauth_secret_here"
+
+# Google OAuth
+GOOGLE_CLIENT_ID="your_google_client_id_here"
+GOOGLE_CLIENT_SECRET="your_google_client_secret_here"
+
+# Gemini API
+GEMINI_API_KEY="your_gemini_api_key_here"
+
+# OpenAI API
+OPENAI_API_KEY="your_openai_api_key_here"
+OPENAI_MODEL="gpt-5.0-nano"
+
+# Cloudinary (Media Hosting)
+NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME="your_cloudinary_cloud_name"
+NEXT_PUBLIC_CLOUDINARY_UPLOAD_PRESET="your_upload_preset"
+CLOUDINARY_API_KEY="your_cloudinary_api_key"
+CLOUDINARY_API_SECRET="your_cloudinary_api_secret"
+
+# Razorpay (Payments)
+RAZORPAY_KEY_ID="your_razorpay_key_id"
+RAZORPAY_KEY_SECRET="your_razorpay_key_secret"
+RAZORPAY_WEBHOOK_SECRET="your_razorpay_webhook_secret"
+NEXT_PUBLIC_RAZORPAY_KEY_ID="your_razorpay_key_id"
+
+
+```
