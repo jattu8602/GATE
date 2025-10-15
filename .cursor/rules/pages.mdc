@@ -1,0 +1,30 @@
+# your task is to make small , medium and larges sized  with nice ui  pages
+
+Contact page - we have watsapp  , instagram , gmail ,  make a form  (name , email , number ,  title , description , submit button ) - anyone can send this weather he is authenticated or not  but must be a human  apply human verification   -  send to the db  make a model  seperateley  - it will be seend by admin too if a new contact message appear in admin/contacts   - make a page too -------- make nice ui and responsive
+
+
+Privacy - make nice privacy policy page of this application
+
+
+terms - make terms page by own
+
+
+
+reviews - for this access my db and access the review data  just by seeing it make a best  frontend - its gonna be a fronted page okay just see the mongodb data for making this    okay  no backend will be connected  - just take data once and apply it in page
+
+team  -  make nice data.js file (id , name , image , linkedin , insta , twitter ) - i will fill it by my own  -  makee dummy data for now   it will be hardcoded data file
+
+services - the services we provide in this application complete  description with feature  you have to go through complete project for this
+
+
+then update  - this gonna be all about the future update ( i m thinking of future update - update  our team is working on making the application faster , addming more sectional tests , will add more exams later , continously upgrading and making user experience better   )
+
+
+
+
+
+
+
+
+
+ these pages will  boost the seo so make them perfectly okay   and for improving you cann add more by own 

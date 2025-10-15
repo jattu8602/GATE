@@ -1,0 +1,19 @@
+{
+  "functions": {
+    "app/api/tests/[id]/download/route.js": {
+      "maxDuration": 30
+    },
+    "app/api/lexia/tests/[id]/download/route.js": {
+      "maxDuration": 30
+    }
+  },
+  "env": {
+    "PUPPETEER_SKIP_CHROMIUM_DOWNLOAD": "true"
+  },
+  "crons": [
+    {
+      "path": "/api/cron/check-expired-users",
+      "schedule": "0 0 * * *"
+    }
+  ]
+}
